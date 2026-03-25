@@ -8,7 +8,7 @@ namespace Modul4_103022400126
     {
         public string getKodePaket(string namaPaket)
         {
-            // Implementasi Table Driven menggunakan Dictionary
+            
             Dictionary<string, string> tabelPaket = new Dictionary<string, string>()
             {
                 {"Basic", "P201"},
@@ -23,7 +23,6 @@ namespace Modul4_103022400126
                 {"Traveler", "P210"}
             };
 
-            // Mengecek apakah nama paket ada di dalam tabel
             if (tabelPaket.ContainsKey(namaPaket))
             {
                 return tabelPaket[namaPaket];
