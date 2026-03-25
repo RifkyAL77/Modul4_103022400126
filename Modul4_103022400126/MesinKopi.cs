@@ -6,9 +6,13 @@ namespace Modul4_103022400126
 {
     public class MesinKopi
     {
-        public enum State { OFF, STANDBY, BREWING, MAINTENANCE }
+        public enum State {
+            OFF, STANDBY, BREWING, MAINTENANCE 
+        }
 
-        public enum Trigger { POWER_ON, POWER_OFF, START_BREW, FINISH_BREW, START_MAINTENANCE, FINISH_MAINTENANCE }
+        public enum Trigger {
+            POWER_ON, POWER_OFF, START_BREW, FINISH_BREW, START_MAINTENANCE, FINISH_MAINTENANCE 
+        }
 
         public State currentState = State.OFF;
 
